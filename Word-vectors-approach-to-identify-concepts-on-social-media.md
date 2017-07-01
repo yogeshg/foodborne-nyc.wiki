@@ -18,3 +18,9 @@ each word in a (300 - dimensional) space where words that co-occur in contexts m
 
 ## Convolutional Neural Networks
 Convolutional layers in Neural Networks have been used to get information about near-by pieces in sequences. For example, 2D Convolutions in Images, 1D Convolutions in Speech processing and NLP. In NLP domain, Convolutional filters essentially translate to n-grams.
+
+## Design
+
+## Experiments
+
+## Conclusions
