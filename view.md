@@ -1,6 +1,6 @@
 loss|f1|aupr|description
 ----|--|----|---
-![](view/20171201_022517_047bbe/loss.png)|![](view/20171201_022517_047bbe/f1.png)|![](view/20171201_022517_047bbe/aupr.png)|Experiment: twitter.biased Time stamp: 20171201\_022517\_047bbe
+![](view/20171201_022517_047bbe/loss.png)|![](view/20171201_022517_047bbe/f1.png)|![](view/20171201_022517_047bbe/aupr.png)|Experiment: twitter.biased<br>Time stamp: 20171201\_022517\_047bbe
 
 ![](view/20171201_022517_047bbe/loss.png)|![](view/20171201_022517_047bbe/f1.png)|![](view/20171201_022517_047bbe/aupr.png)
 
