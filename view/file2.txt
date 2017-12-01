@@ -1,0 +1,6 @@
+20171201_021852_047bbe| twitter.gold 
+20171201_022206_047bbe| twitter.silver 
+20171201_022517_047bbe| twitter.biased 
+20171201_030421_047bbe| yelp.gold 
+20171201_033955_047bbe| yelp.silver 
+20171201_035251_047bbe| yelp.biased 

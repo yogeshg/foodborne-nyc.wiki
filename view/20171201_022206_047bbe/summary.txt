@@ -1,0 +1,12 @@
+Net(
+  (embeddings): Embedding(174716, 300)
+  (pad1_0): ConstantPad1d((1, 0))
+  (conv1_0): Conv1d (300, 50, kernel_size=(1,), stride=(1,))
+  (pad1_1): ConstantPad1d((1, 1))
+  (conv1_1): Conv1d (300, 50, kernel_size=(2,), stride=(1,))
+  (pad1_2): ConstantPad1d((2, 1))
+  (conv1_2): Conv1d (300, 50, kernel_size=(3,), stride=(1,))
+  (pad1_3): ConstantPad1d((2, 2))
+  (conv1_3): Conv1d (300, 50, kernel_size=(4,), stride=(1,))
+  (fc): Linear(in_features=200, out_features=1)
+)
