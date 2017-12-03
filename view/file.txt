@@ -1,0 +1,6 @@
+20171203_140852_c597c3| twitter.gold 
+20171203_141209_c597c3| twitter.silver 
+20171203_141452_c597c3| twitter.biased 
+20171203_145035_c597c3| yelp.gold 
+20171203_152701_c597c3| yelp.silver 
+20171203_154052_c597c3| yelp.biased 

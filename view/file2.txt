@@ -1,6 +1,0 @@
-20171201_120739_fd303a| twitter.gold 
-20171201_121028_fd303a| twitter.silver 
-20171201_121236_fd303a| twitter.biased 
-20171201_122621_fd303a| yelp.gold 
-20171201_123721_fd303a| yelp.silver 
-20171201_124910_fd303a| yelp.biased 

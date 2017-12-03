@@ -1,0 +1,22 @@
+{
+  "activation": "relu", 
+  "beta_1": 0.9, 
+  "beta_2": 0.999, 
+  "commit_hash": "c597c3409579c072c16b6641ab1fc3a72ec3ac29", 
+  "dataset": "twitter.gold", 
+  "dimensions": 300, 
+  "dropout_rate": 0.5, 
+  "embeddingspath": "data/vectors_yelp.txt", 
+  "epsilon": 1e-08, 
+  "filters": 50, 
+  "finetune": false, 
+  "kernel_sizes": [
+    1, 
+    2, 
+    3
+  ], 
+  "lr": 0.0005, 
+  "pooling": "max", 
+  "vocab_size": 174716, 
+  "weight_decay": 0.001
+}
