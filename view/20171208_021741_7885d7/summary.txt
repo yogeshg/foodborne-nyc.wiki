@@ -1,0 +1,15 @@
+Net(
+  (embeddings): Embedding(40326, 300)
+  (pad1_0): ConstantPad1d((1, 0))
+  (conv1_0): Conv1d (300, 75, kernel_size=(1,), stride=(1,))
+  (drop1_0): Dropout(p=0.5)
+  (pad1_1): ConstantPad1d((1, 1))
+  (conv1_1): Conv1d (300, 75, kernel_size=(2,), stride=(1,))
+  (drop1_1): Dropout(p=0.5)
+  (pad1_2): ConstantPad1d((2, 1))
+  (conv1_2): Conv1d (300, 75, kernel_size=(3,), stride=(1,))
+  (drop1_2): Dropout(p=0.5)
+  (fc): Linear(in_features=225, out_features=1)
+)
+all_parameters: [[12097800], [], [22500, 75], [], [], [45000, 75], [], [], [67500, 75], [], [225, 1]]
+trainable_parameters: 135451

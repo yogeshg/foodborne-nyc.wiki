@@ -1,0 +1,21 @@
+{
+  "activation": "relu", 
+  "beta_1": 0.9, 
+  "beta_2": 0.999, 
+  "commit_hash": "7885d734c1baf580db1deaf09fe7d3bdc7bc179c", 
+  "dataset": "yelp.biased", 
+  "dimensions": 300, 
+  "dropout_rate": 0.5, 
+  "embeddings_path": "data/glove.840B.300d.txt", 
+  "epsilon": 1e-08, 
+  "filters": 10, 
+  "finetune": false, 
+  "kernel_sizes": [
+    1, 
+    2
+  ], 
+  "lr": 0.001, 
+  "pooling": "max", 
+  "vocab_size": 40326, 
+  "weight_decay": 0.001
+}

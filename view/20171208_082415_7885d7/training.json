@@ -1,0 +1,5 @@
+{
+  "es__best_val_f1": 0.71076233183856441, 
+  "total_epochs": 60, 
+  "es__best_epoch": 45
+}

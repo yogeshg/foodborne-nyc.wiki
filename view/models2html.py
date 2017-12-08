@@ -14,6 +14,7 @@ def main(fname):
 	models = []
 	with open(fname, 'r') as f:
 		for l in f:
+			# print l
 			(identifier, params) = l.strip().split('|')
 			# params = float(params.replace(',', ''))
 			models.append( (params, identifier) )

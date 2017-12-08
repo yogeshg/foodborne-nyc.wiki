@@ -1,0 +1,18 @@
+{
+  "activation": "relu", 
+  "beta_1": 0.9, 
+  "beta_2": 0.999, 
+  "dimensions": 300, 
+  "dropout_rate": 0.5, 
+  "epsilon": 1e-08, 
+  "filters": 75, 
+  "finetune": false, 
+  "kernel_sizes": [
+    1, 
+    2
+  ], 
+  "lr": 0.001, 
+  "pooling": "max", 
+  "vocab_size": 40326, 
+  "weight_decay": 0.001
+}
