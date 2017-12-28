@@ -8,7 +8,7 @@ FLAGS=--output-directory=$(OUTDIR)
 all: $(TARGETS)
 
 %.tex: %.md
-	pandoc --to latex --from markdown -o $@ $<
+	./scripts/make_sentinent_tex.py $<
 
 %.pdf: %.tex *.tex
 	pdflatex --output-directory=$(OUTDIR) $<
