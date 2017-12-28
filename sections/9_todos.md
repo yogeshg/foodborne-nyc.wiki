@@ -17,7 +17,7 @@
 4. HP search & Train / Eval Metrics:
     - Metrics -> see "metrics_derivations.pdf" (in Appendix)
     - HP search space (Grid Search in Fall)
-  + Mention invalidated Spring experiments
+        + Mention invalidated Spring experiments
     - Best resulting Model hyperparameters
     - Grid Results table & interpretation
 5. Official Tests of Best Biased, Gold, Silver for Yelp & Twitter
