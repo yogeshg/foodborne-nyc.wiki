@@ -8,7 +8,7 @@ FLAGS=--output-directory=$(OUTDIR)
 all: $(TARGETS)
 
 %.tex: %.md
-	echo pandoc --to latex --from markdown -o $@ $<
+	pandoc --to latex --from markdown -o $@ $<
 
 %.pdf: %.tex *.tex
 	pdflatex --output-directory=$(OUTDIR) $<
